@@ -1,0 +1,15 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  typescript: {
+    ignoreBuildErrors: true,
+  },
+  images: {
+    unoptimized: true,
+  },
+  logging: {
+    browserToTerminal: true,
+  },
+  allowedDevOrigins: ['192.168.1.7'],
+}
+
+export default nextConfig
